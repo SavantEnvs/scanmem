@@ -1,0 +1,11 @@
+project: savantenvs/scanmem
+target: scanmem-commands
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_scanmem_commands
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/scanmem-commands/testsuite

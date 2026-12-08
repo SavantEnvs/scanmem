@@ -1,0 +1,6 @@
+snapshot
+=
+lregions
+dregion !0
+list
+write i8 0 1

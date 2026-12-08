@@ -1,0 +1,8 @@
+option scan_data_type int32
+322420958
+list
+set 0=777
+777
+list
+delete 0
+list

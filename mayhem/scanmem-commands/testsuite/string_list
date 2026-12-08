@@ -1,0 +1,4 @@
+option scan_data_type string
+" hello scanmem
+list
+write string 0 x
